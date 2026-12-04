@@ -1,1 +1,199 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Schedulr | Class Scheduling System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">
+                <i data-lucide="calendar-range"></i>
+            </div>
+
+            <span>Schedulr.</span>
+        </div>
+
+        <div class="workspace-label">WORKSPACE</div>
+
+        <nav class="navigation">
+
+            <button class="nav-item active" data-page="dashboard">
+                <i data-lucide="layout-grid"></i>
+                <span>Dashboard</span>
+            </button>
+
+            <button class="nav-item" data-page="schedules">
+                <i data-lucide="calendar-days"></i>
+                <span>Schedules</span>
+            </button>
+
+            <button class="nav-item" data-page="instructors">
+                <i data-lucide="users"></i>
+                <span>Instructors</span>
+            </button>
+
+            <button class="nav-item" data-page="subjects">
+                <i data-lucide="book-open"></i>
+                <span>Subjects</span>
+            </button>
+
+            <button class="nav-item" data-page="rooms">
+                <i data-lucide="building-2"></i>
+                <span>Rooms</span>
+            </button>
+
+            <button class="nav-item" data-page="sections">
+                <i data-lucide="layers"></i>
+                <span>Sections</span>
+            </button>
+
+            <button class="nav-item" data-page="reports">
+                <i data-lucide="chart-no-axes-column"></i>
+                <span>Reports</span>
+            </button>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <button class="nav-item" id="themeToggle">
+                <i data-lucide="moon"></i>
+                <span>Dark Mode</span>
+            </button>
+
+            <div class="academic-year">
+                <span>Academic Year</span>
+                <strong>2026 – 2027</strong>
+            </div>
+
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP HEADER -->
+        <header class="top-header">
+
+            <div class="breadcrumb">
+                Workspace
+                <i data-lucide="chevron-right"></i>
+                <span id="breadcrumb">Dashboard</span>
+            </div>
+
+            <div class="header-actions">
+
+                <button class="icon-button"
+                        id="searchButton"
+                        title="Search">
+                    <i data-lucide="search"></i>
+                </button>
+
+                <button class="icon-button"
+                        id="notificationButton"
+                        title="Notifications">
+                    <i data-lucide="bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="profile-divider"></div>
+
+                <div class="profile">
+
+                    <div class="avatar">AD</div>
+
+                    <div class="profile-info">
+                        <strong>Administrator</strong>
+                        <span>Admin Account</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- DYNAMIC PAGES -->
+        <section id="pageContent" class="page-content"></section>
+
+        <footer class="footer">
+            Schedulr. © 2026 — Class Scheduling System
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- MANAGEMENT MODAL -->
+<div class="modal-overlay" id="modalOverlay" hidden>
+
+    <div class="modal">
+
+        <div class="modal-header">
+
+            <div>
+                <h2 id="modalTitle">Add Record</h2>
+                <p>Manage your academic resources.</p>
+            </div>
+
+            <button class="icon-button" id="closeModal">
+                <i data-lucide="x"></i>
+            </button>
+
+        </div>
+
+        <form id="recordForm">
+
+            <div id="modalFields"></div>
+
+            <div class="modal-actions">
+
+                <button type="button"
+                        class="button button-secondary"
+                        id="cancelModal">
+                    Cancel
+                </button>
+
+                <button type="submit"
+                        class="button button-primary">
+                    Save Record
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- NOTIFICATION TOAST -->
+<div id="toast" class="toast" hidden></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
