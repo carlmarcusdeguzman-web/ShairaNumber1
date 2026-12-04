@@ -1,60 +1,46 @@
 
-/* =========================================
-   SCHEDULR - DESIGN SYSTEM
-========================================= */
+/* Theme */
 
 :root {
     --background: #f7f8fa;
     --surface: #ffffff;
     --surface-hover: #f3f4f6;
-
     --text-primary: #202124;
     --text-secondary: #737782;
     --border: #e9eaee;
-
     --primary: #242529;
     --primary-text: #ffffff;
-
     --lavender: #e8e5fa;
     --blue: #dff0fa;
     --green: #e5f3df;
     --peach: #fbe9e1;
-
     --success: #43865d;
     --danger: #c84d5b;
     --danger-bg: #fff0f1;
-
     --radius: 18px;
     --shadow: 0 4px 20px rgba(0, 0, 0, 0.025);
 }
-
-/* DARK MODE */
 
 body.dark-mode {
     --background: #151619;
     --surface: #1e2024;
     --surface-hover: #292c31;
-
     --text-primary: #f4f4f5;
     --text-secondary: #a0a3ad;
     --border: #33353b;
-
     --primary: #ededf0;
     --primary-text: #202124;
-
     --lavender: #34304a;
     --blue: #263d4b;
     --green: #2d4032;
     --peach: #48352e;
-
     --success: #91cda2;
     --danger: #f29aa5;
     --danger-bg: #38252a;
-
     --shadow: none;
 }
 
-/* RESET */
+/* Base styles */
 
 * {
     margin: 0;
@@ -110,14 +96,12 @@ h1, h2, h3 {
     letter-spacing: -0.5px;
 }
 
-/* MAIN LAYOUT */
-
 .app-layout {
     display: flex;
     min-height: 100vh;
 }
 
-/* SIDEBAR */
+/* Sidebar */
 
 .sidebar {
     width: 240px;
@@ -227,7 +211,7 @@ h1, h2, h3 {
     margin-top: 4px;
 }
 
-/* HEADER */
+/* Header */
 
 .main-content {
     margin-left: 240px;
@@ -243,7 +227,6 @@ h1, h2, h3 {
     padding: 18px 32px;
     background: var(--surface);
     border-bottom: 1px solid var(--border);
-
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -338,7 +321,7 @@ h1, h2, h3 {
     font-size: 11px;
 }
 
-/* PAGE CONTENT */
+/* Page layout */
 
 .page-content {
     width: 100%;
@@ -386,7 +369,7 @@ h1, h2, h3 {
     margin-top: 5px;
 }
 
-/* BUTTONS */
+/* Buttons */
 
 .button {
     display: inline-flex;
@@ -426,7 +409,7 @@ h1, h2, h3 {
     width: 100%;
 }
 
-/* DASHBOARD STATISTICS */
+/* Dashboard */
 
 .stats-grid {
     display: grid;
@@ -490,8 +473,6 @@ h1, h2, h3 {
     color: var(--text-secondary);
 }
 
-/* CARDS */
-
 .card {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -501,13 +482,7 @@ h1, h2, h3 {
     min-width: 0;
 }
 
-.dashboard-grid {
-    display: grid;
-    grid-template-columns: 1.6fr 1fr;
-    gap: 20px;
-    margin-bottom: 20px;
-}
-
+.dashboard-grid,
 .dashboard-bottom {
     display: grid;
     grid-template-columns: 1.6fr 1fr;
@@ -515,7 +490,7 @@ h1, h2, h3 {
     margin-bottom: 20px;
 }
 
-/* CHART */
+/* Chart */
 
 .chart-container {
     height: 220px;
@@ -546,20 +521,12 @@ h1, h2, h3 {
     max-width: 45px;
     min-height: 4px;
     border-radius: 9px 9px 4px 4px;
-    background: linear-gradient(
-        180deg,
-        #a8a4e5,
-        #dedcf6
-    );
+    background: linear-gradient(180deg, #a8a4e5, #dedcf6);
     transition: height 0.3s;
 }
 
 .chart-column:nth-child(even) .chart-bar {
-    background: linear-gradient(
-        180deg,
-        #8dc4e1,
-        #deeff8
-    );
+    background: linear-gradient(180deg, #8dc4e1, #deeff8);
 }
 
 .chart-label {
@@ -567,7 +534,7 @@ h1, h2, h3 {
     font-size: 12px;
 }
 
-/* QUICK ACTIONS */
+/* Quick actions */
 
 .quick-actions {
     display: grid;
@@ -618,7 +585,7 @@ h1, h2, h3 {
     font-weight: 600;
 }
 
-/* CONFLICT MONITOR */
+/* Alerts */
 
 .alert {
     display: flex;
@@ -645,7 +612,7 @@ h1, h2, h3 {
     margin-top: 4px;
 }
 
-/* UTILIZATION */
+/* Room utilization */
 
 .progress-item {
     margin-bottom: 20px;
@@ -684,7 +651,7 @@ h1, h2, h3 {
     background: #91c8db;
 }
 
-/* TABLES */
+/* Tables */
 
 .table-wrapper {
     width: 100%;
@@ -784,7 +751,7 @@ tbody tr:hover {
     color: var(--text-secondary);
 }
 
-/* SEARCH AND FILTERS */
+/* Search and filters */
 
 .toolbar {
     display: flex;
@@ -822,7 +789,7 @@ tbody tr:hover {
     color: var(--text-primary);
 }
 
-/* SCHEDULE BUILDER */
+/* Schedule form */
 
 .schedule-layout {
     display: grid;
@@ -908,7 +875,7 @@ tbody tr:hover {
     margin-top: 24px;
 }
 
-/* REPORTS */
+/* Reports */
 
 .report-grid {
     display: grid;
@@ -946,7 +913,7 @@ tbody tr:hover {
     color: var(--text-secondary);
 }
 
-/* MODAL */
+/* Modal */
 
 .modal-overlay {
     position: fixed;
@@ -996,7 +963,7 @@ tbody tr:hover {
     margin-top: 25px;
 }
 
-/* TOAST */
+/* Notifications */
 
 .toast {
     position: fixed;
@@ -1012,8 +979,6 @@ tbody tr:hover {
     z-index: 2000;
 }
 
-/* FOOTER */
-
 .footer {
     margin-top: auto;
     padding: 24px;
@@ -1022,7 +987,7 @@ tbody tr:hover {
     font-size: 11px;
 }
 
-/* RESPONSIVE DESIGN */
+/* Responsive layout */
 
 @media (max-width: 1200px) {
     .stats-grid,
@@ -1125,6 +1090,8 @@ tbody tr:hover {
         gap: 0;
     }
 }
+
+/* Print layout */
 
 @media print {
     body,
